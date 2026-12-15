@@ -1,0 +1,23 @@
+[
+    {
+      "id": 1,
+      "name": "Беспроводные наушники",
+      "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
+      "price": 89.9,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Алмазная кирка",
+      "imageUrl": "https://cdn11.bigcommerce.com/s-izu49/images/stencil/1280x1280/products/13598/14486/982D685__94120.1727197118.jpg?c=2?imbypass=on",
+      "price": 9999.99,
+      "inStock": false
+    },
+    {
+      "id": 3,
+      "name": "Проводная мышка Logitech g103",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcECwgug3mEDXxAIuGO-_G4zEJu91Fbg8EJuual1lZfhJC_spCfSLnQk69&s=10",
+      "price": 0,
+      "inStock": false
+    }
+]
